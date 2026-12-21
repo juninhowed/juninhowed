@@ -48,6 +48,12 @@ Também tenho experiência em projetos de automação, análise de dados e aplic
 
 ## Experiência em projetos
 
+### RUAPLAY — Plataforma de Operações de Campo e Mídia Indoor
+Plataforma SaaS comercial de torre de controle operacional voltada para gestão de equipes de campo, frotas e mídia promocional, com arquitetura containerizada e foco em segurança e escalabilidade.
+- **Funcionalidades principais:** despacho de motoboys/entregadores por proximidade, controle de distribuição de materiais de campanha, *geofencing*, gestão de equipes e frotas, além de pareamento e cache para TVs promocionais com comprovação de exibição (*proof-of-play*).
+- **Segurança e governança:** controle de acesso baseado em funções (RBAC), adequação à LGPD e autenticação via API keys.
+- **Arquitetura e stack:** ambiente multi-serviços com **Docker Compose**, **PostgreSQL / PostGIS**, **Node.js / Express**, **React / Vite / TypeScript** e **Nginx**, além de dashboards gerenciais integrados.
+
 ### Infraestrutura e expansão de ambientes corporativos
 Participação na implantação de infraestrutura de TI de uma nova unidade industrial de aproximadamente 40 mil m², envolvendo planejamento e implantação de cabeamento estruturado, redes, servidores, virtualização, CFTV, telefonia e integração com sistemas corporativos.
 
